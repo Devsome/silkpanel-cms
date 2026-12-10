@@ -1,6 +1,11 @@
 {
-    "current": "3.2.12",
+    "current": "3.2.13",
     "changelog": {
+        "3.2.13": {
+            "title": "Dependency Security Update",
+            "description": "Updated public Composer and Node.js dependencies to the latest compatible versions, including fixes for reported npm security vulnerabilities. Existing private SilkPanel package versions remain unchanged. Updating is recommended for all installations.",
+            "released_at": "2026-12-10"
+        },
         "3.2.12": {
             "title": "Filament Security Hotfix",
             "description": "Updated Filament packages to 5.12.5 to address security vulnerabilities involving authorization, data exposure, RichEditor JavaScript execution, export formula injection and notification processing. Updating is strongly recommended for all installations.",
