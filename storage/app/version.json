@@ -1,6 +1,11 @@
 {
-    "current": "3.2.13",
+    "current": "3.2.14",
     "changelog": {
+        "3.2.14": {
+            "title": "Symfony Security Hotfix",
+            "description": "Updated Symfony components to the latest compatible versions, including Symfony 7.4.27 security fixes for vulnerabilities disclosed on December 16, 2026, and Laravel to 13.48.0. Updating is strongly recommended for all installations.",
+            "released_at": "2026-12-16"
+        },
         "3.2.13": {
             "title": "Dependency Security Update",
             "description": "Updated public Composer and Node.js dependencies to the latest compatible versions, including fixes for reported npm security vulnerabilities. Existing private SilkPanel package versions remain unchanged. Updating is recommended for all installations.",
