@@ -1,6 +1,11 @@
 {
-    "current": "3.2.14",
+    "current": "3.2.15",
     "changelog": {
+        "3.2.15": {
+            "title": "Guzzle and Nette Security Hotfix",
+            "description": "Updated Guzzle to 8.8.1 and Nette PHP Generator to 4.2.5 to address GHSA-jxpx-53gf-mvvw and GHSA-mp5c-9gfw-hcpj (CVE-2026-154729). Updating is strongly recommended for all installations.",
+            "released_at": "2026-12-17"
+        },
         "3.2.14": {
             "title": "Symfony Security Hotfix",
             "description": "Updated Symfony components to the latest compatible versions, including Symfony 7.4.27 security fixes for vulnerabilities disclosed on December 16, 2026, and Laravel to 13.48.0. Updating is strongly recommended for all installations.",
