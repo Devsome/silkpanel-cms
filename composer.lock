@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6bb06458906f6edcb7e5d9bafa3d9dad",
+    "content-hash": "62b34a37502d73ccf93a8be58abd438c",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -4187,17 +4187,11 @@
         },
         {
             "name": "openspout/openspout",
-            "version": "v4.33.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/openspout/openspout.git",
-                "reference": "8ddddbb3ece300a84bb13205e40686b78c39fde7"
-            },
+            "version": "4.33.0",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/openspout/openspout/zipball/8ddddbb3ece300a84bb13205e40686b78c39fde7",
-                "reference": "8ddddbb3ece300a84bb13205e40686b78c39fde7",
-                "shasum": ""
+                "url": "security/openspout/dist/openspout-4.33.0-ghsa-84qc-g7hh-cwgg.zip",
+                "shasum": "1d72ed0366be7a17535d3d15738d0c53f9ccecbd"
             },
             "require": {
                 "ext-dom": "*",
@@ -4233,7 +4227,14 @@
                     "OpenSpout\\": "src/"
                 }
             },
-            "notification-url": "https://packagist.org/downloads/",
+            "autoload-dev": {
+                "psr-4": {
+                    "OpenSpout\\Benchmarks\\": "benchmarks/"
+                },
+                "classmap": [
+                    "tests/"
+                ]
+            },
             "license": [
                 "MIT"
             ],
@@ -4246,13 +4247,13 @@
             "description": "PHP Library to read and write spreadsheet files (CSV, XLSX and ODS), in a fast and scalable way",
             "homepage": "https://github.com/openspout/openspout",
             "keywords": [
-                "OOXML",
                 "csv",
                 "excel",
                 "memory",
                 "odf",
                 "ods",
                 "office",
+                "ooxml",
                 "open",
                 "php",
                 "read",
@@ -4261,23 +4262,7 @@
                 "stream",
                 "write",
                 "xlsx"
-            ],
-            "support": {
-                "issues": "https://github.com/openspout/openspout/issues",
-                "source": "https://github.com/openspout/openspout/tree/v4.33.0"
-            },
-            "funding": [
-                {
-                    "url": "https://paypal.me/filippotessarotto",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/Slamdunk",
-                    "type": "github"
-                }
-            ],
-            "time": "2026-11-19T13:20:45+00:00",
-            "published-time": "2026-11-19T13:21:34+00:00"
+            ]
         },
         {
             "name": "paragonie/constant_time_encoding",
