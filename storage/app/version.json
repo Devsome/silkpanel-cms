@@ -1,6 +1,11 @@
 {
-    "current": "3.2.16",
+    "current": "3.2.17",
     "changelog": {
+        "3.2.17": {
+            "title": "OpenSpout Security Hotfix",
+            "description": "Backported the OpenSpout security fix for GHSA-84qc-g7hh-cwgg to the Filament-compatible 4.33.0 release, preventing memory exhaustion when processing crafted ODS and XLSX files. Updating is strongly recommended for all installations.",
+            "released_at": "2026-12-23"
+        },
         "3.2.16": {
             "title": "CommonMark Security Hotfix",
             "description": "Updated league/commonmark to 2.11.1 to address a denial-of-service vulnerability affecting Markdown rendering (GHSA-3jp3-hwvj-8g9p). Updating is strongly recommended for all installations.",
