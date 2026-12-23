@@ -1,6 +1,11 @@
 {
-    "current": "3.2.15",
+    "current": "3.2.16",
     "changelog": {
+        "3.2.16": {
+            "title": "CommonMark Security Hotfix",
+            "description": "Updated league/commonmark to 2.11.1 to address a denial-of-service vulnerability affecting Markdown rendering (GHSA-3jp3-hwvj-8g9p). Updating is strongly recommended for all installations.",
+            "released_at": "2026-12-23"
+        },
         "3.2.15": {
             "title": "Guzzle and Nette Security Hotfix",
             "description": "Updated Guzzle to 8.8.1 and Nette PHP Generator to 4.2.5 to address GHSA-jxpx-53gf-mvvw and GHSA-mp5c-9gfw-hcpj (CVE-2026-154729). Updating is strongly recommended for all installations.",
