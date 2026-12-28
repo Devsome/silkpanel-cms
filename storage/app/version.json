@@ -1,6 +1,11 @@
 {
-    "current": "3.2.18",
+    "current": "3.2.19",
     "changelog": {
+        "3.2.19": {
+            "title": "CommonMark Security Hotfix",
+            "description": "Updated league/commonmark to 2.12.0 to address a denial-of-service vulnerability in the optional Markdown Embed extension (GHSA-5gh6-chcf-gvwv).",
+            "released_at": "2026-12-28"
+        },
         "3.2.18": {
             "title": "Composer Security Hotfix",
             "description": "Updated Eloquent Power Joins to 4.4.1 to address a high-severity SQL injection vulnerability (GHSA-x2qr-f49m-x39g), Carbon to 3.17.0 for CPU exhaustion fixes, and OpenSpout to the official 4.33.1 security release, replacing the temporary local backport. Updating is strongly recommended for all installations.",
