@@ -1,6 +1,11 @@
 {
-    "current": "3.2.19",
+    "current": "3.2.20",
     "changelog": {
+        "3.2.20": {
+            "title": "Composer Security Hotfix",
+            "description": "Updated egulias/email-validator to 4.0.7, nette/php-generator to 4.2.6 and masterminds/html5 to 2.15.1 to address SMTP command injection, unsafe code generation, HTML sanitization issues and denial-of-service risks.",
+            "released_at": "2026-12-28"
+        },
         "3.2.19": {
             "title": "CommonMark Security Hotfix",
             "description": "Updated league/commonmark to 2.12.0 to address a denial-of-service vulnerability in the optional Markdown Embed extension (GHSA-5gh6-chcf-gvwv).",
