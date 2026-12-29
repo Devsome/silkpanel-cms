@@ -1,6 +1,11 @@
 {
-    "current": "3.2.20",
+    "current": "3.2.21",
     "changelog": {
+        "3.2.21": {
+            "title": "Critical Livewire Security Update",
+            "description": "Updated livewire/livewire to 4.4.14 to fix a critical remote code execution vulnerability in paginated components (GHSA-cj62-77f8-5j8p). Updated nette/php-generator to 4.2.7 to address unsafe code generation and nette/utils to 4.1.7 to fix a denial-of-service issue in text conversion. Please update immediately.",
+            "released_at": "2026-12-29"
+        },
         "3.2.20": {
             "title": "Composer Security Hotfix",
             "description": "Updated egulias/email-validator to 4.0.7, nette/php-generator to 4.2.6 and masterminds/html5 to 2.15.1 to address SMTP command injection, unsafe code generation, HTML sanitization issues and denial-of-service risks.",
