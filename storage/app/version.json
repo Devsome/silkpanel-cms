@@ -1,6 +1,11 @@
 {
-    "current": "3.2.21",
+    "current": "3.2.22",
     "changelog": {
+        "3.2.22": {
+            "title": "OpenSpout Security Update",
+            "description": "Updated openspout/openspout to 4.33.2 to fix two denial-of-service vulnerabilities that could exhaust memory when reading crafted XLSX or ODS files (GHSA-7g7f-p94m-g5hm and GHSA-pq3h-25qj-3r5g).",
+            "released_at": "2026-12-30"
+        },
         "3.2.21": {
             "title": "Critical Livewire Security Update",
             "description": "Updated livewire/livewire to 4.4.14 to fix a critical remote code execution vulnerability in paginated components (GHSA-cj62-77f8-5j8p). Updated nette/php-generator to 4.2.7 to address unsafe code generation and nette/utils to 4.1.7 to fix a denial-of-service issue in text conversion. Please update immediately.",
