@@ -1,6 +1,11 @@
 {
-    "current": "3.2.22",
+    "current": "3.2.23",
     "changelog": {
+        "3.2.23": {
+            "title": "OpenSpout Security Update",
+            "description": "Updated openspout/openspout to 4.33.3 to fix a denial-of-service vulnerability when reading XLSX files with malformed number formats (GHSA-2fvc-2hc6-3v92).",
+            "released_at": "2026-12-31"
+        },
         "3.2.22": {
             "title": "OpenSpout Security Update",
             "description": "Updated openspout/openspout to 4.33.2 to fix two denial-of-service vulnerabilities that could exhaust memory when reading crafted XLSX or ODS files (GHSA-7g7f-p94m-g5hm and GHSA-pq3h-25qj-3r5g).",
